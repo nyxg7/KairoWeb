@@ -1,6 +1,0 @@
-from PIL import Image
-paths = ["/mnt/data/95978-954186-justin-bieber.jpg", "/mnt/data/45402-295484-patrick-jane.gif"]
-for p in paths:
-    im = Image.open(p)
-    print(p.split("/")[-1], im.format, im.size, getattr(im, "n_frames", 1))
-
