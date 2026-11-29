@@ -9,4 +9,5 @@ A personal socials page with a dark aesthetic, purple glow and gaming-inspired d
 - **Discord:** nyxg7
 - **Twitch:** [tayzyxn](https://www.twitch.tv/tayzyxn)
 - **Twitter / X:** Coming soon
+
 Made by **nyxg7** ❤️
